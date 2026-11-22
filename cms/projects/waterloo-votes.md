@@ -10,9 +10,6 @@ project_url: "https://www.waterloovotes.ca/"
 has_privacy_policy: false
 has_data_delete: false
 logo: "local/waterloo-votes-logo.svg"
-screenshots:
-  - "local/waterloo-votes-overview.webp"
-  - "local/waterloo-votes-candidate-comparison.webp"
 features:
   - "Extensive respectful data-scraping"
   - "Analysis of mayoral candidate claims"
