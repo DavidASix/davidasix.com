@@ -2,6 +2,7 @@ import "~/styles/globals.css";
 
 import { type Metadata } from "next";
 import { Roboto_Flex, Jersey_10 } from "next/font/google";
+import Script from "next/script";
 import HolyLoader from "holy-loader";
 
 import { TRPCReactProvider } from "~/trpc/react";
@@ -40,6 +41,14 @@ export default function RootLayout({
       className={`${roboto.variable} ${jersey10.variable} bg-background scroll-smooth`}
     >
       <body className="text-foreground flex min-h-screen flex-col">
+        <Script id="plausible-init">
+          {`window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+plausible.init()`}
+        </Script>
+        <Script
+          async
+          src="https://analytics.redoxford.com/js/pa-IvPD_XmCINUbWr1z64BnF.js"
+        />
         <HolyLoader color="#a855f7" height={6} />
         <NoiseBackground />
         <PageBackground>
